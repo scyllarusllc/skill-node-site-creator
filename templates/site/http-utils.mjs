@@ -6,7 +6,7 @@ const TYPES = { '.html': 'text/html; charset=utf-8', '.css': 'text/css; charset=
   '.jpg': 'image/jpeg', '.webp': 'image/webp', '.txt': 'text/plain; charset=utf-8', '.xml': 'application/xml; charset=utf-8' };
 const COMPRESSIBLE = new Set(['.html', '.css', '.js', '.svg', '.txt', '.xml']);
 // Same-origin only: nothing is loaded from a CDN, so nothing needs to be allowed.
-export const CSP = "default-src 'self'; img-src 'self' data:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'";
+export const CSP = "default-src 'self'; img-src 'self' data: blob:; style-src 'self'; script-src 'self'; connect-src 'self'; form-action 'self'; frame-ancestors 'none'; base-uri 'none'; object-src 'none'";
 
 export const lru = (cache, key, value, limit) => { if (cache.size >= limit) cache.delete(cache.keys().next().value); cache.set(key, value); return value; };
 
