@@ -1,0 +1,17 @@
+{
+  "name": "@@SLUG@@",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "@@NAME@@",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs",
+    "build": "node scripts/build-pages.mjs",
+    "predev": "npm run build",
+    "prestart": "npm run build",
+    "migrate": "node scripts/migrate.mjs"
+  },
+  "engines": { "node": ">=22.13" },
+  "dependencies": { "sharp": "^0.34.0" }
+}

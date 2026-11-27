@@ -1,0 +1,22 @@
+[Unit]
+Description=@@NAME@@
+After=network.target
+
+[Service]
+Type=simple
+User=@@SLUG@@
+WorkingDirectory=/opt/@@SLUG@@
+EnvironmentFile=/opt/@@SLUG@@/.env
+Environment=NODE_ENV=production
+ExecStart=/usr/bin/node server.mjs
+Restart=on-failure
+RestartSec=3
+TimeoutStopSec=30
+# Hardening: the process only needs to write its own data directory.
+NoNewPrivileges=true
+ProtectSystem=strict
+ReadWritePaths=/opt/@@SLUG@@/storage
+PrivateTmp=true
+
+[Install]
+WantedBy=multi-user.target

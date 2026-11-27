@@ -1,0 +1,19 @@
+{
+  "Main navigation": ["主导航"],
+  "Browse": ["浏览"],
+  "Post a listing": ["发布信息"],
+  "My posts": ["我的发布"],
+  "Sign in with Google": ["使用 Google 登录"],
+  "Sign out": ["退出登录"],
+  "Home": ["首页"],
+  "Find something good.": ["发现好物。"],
+  "Local listings, shared by people nearby.": ["来自身边的人分享的本地信息。"],
+  "Search listings": ["搜索信息"],
+  "Title": ["标题"],
+  "Description": ["描述"],
+  "Price (USD)": ["价格（美元）"],
+  "Contact": ["联系方式"],
+  "Valid until": ["有效期至"],
+  "Photos (JPG, PNG or WebP, up to 5 MB each)": ["照片（JPG、PNG 或 WebP，每张不超过 5 MB）"],
+  "Publish": ["发布"]
+}
